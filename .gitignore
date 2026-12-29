@@ -1,0 +1,7 @@
+dumped_videos/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.o
+.pytest_cache/
